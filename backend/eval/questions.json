@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "What is Python?",
+    "expected_keywords": ["programming", "language", "high-level"]
+  },
+  {
+    "id": 2,
+    "question": "What data types does Python have?",
+    "expected_keywords": ["lists", "dictionaries", "tuples", "sets"]
+  },
+  {
+    "id": 3,
+    "question": "Why is Python called batteries included?",
+    "expected_keywords": ["standard", "library", "comprehensive", "modules"]
+  },
+  {
+    "id": 4,
+    "question": "How are functions defined in Python?",
+    "expected_keywords": ["def", "function", "definition", "parameters"]
+  }
+]

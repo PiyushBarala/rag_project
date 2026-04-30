@@ -1,0 +1,26 @@
+{
+  "name": "rag-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "check-env": "tsx src/check-env.ts",
+    "download-model": "tsx src/download-model.ts",
+    "predev": "npm run download-model",
+    "dev": "tsx watch src/index.ts",
+    "prestart": "npm run download-model",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.4.0",
+    "@hono/node-server": "^1.11.0",
+    "@supabase/supabase-js": "^2.43.0",
+    "@huggingface/transformers": "^3.0.0",
+    "groq-sdk": "^0.5.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.0",
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0"
+  }
+}
